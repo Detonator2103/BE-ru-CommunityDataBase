@@ -181,6 +181,9 @@ article ol {
 article p {
   margin-block: 0.7rem;
 }
+article .callout-title p {
+  margin: 0;
+}
 article li > ul,
 article li > ol {
   margin-block: 0;
