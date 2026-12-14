@@ -193,3 +193,12 @@ article li > ol {
 .callout:not(.is-collapsed) > .callout-title {
   padding-bottom: 0.3rem;
 }
+
+// Возвращение компактного вида свернотому выносному блоку
+.callout.is-collapsed .callout-content > * {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+.callout.is-collapsed .callout-content > :first-child {
+  margin-top: -1rem !important;
+}
