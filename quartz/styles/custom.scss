@@ -158,12 +158,35 @@ article iframe.static {
   background: linear-gradient(to right, transparent, #0c89e5, #afe1fc, #0c89e5, transparent);
 }
 
-/* строка таблицы, где все ячейки пустые, рисуется как разделитель */
+// Цвет полос-разделителей таблиц "| --- |"
+:root[saved-theme="echo"] tr {
+  border-bottom-color: #0c89e5;
+}
+
+// Пустая строка таблицы "| --- |" как разделитель
 tbody tr:not(:has(td:not(:empty))) {
   border-bottom: none;
 }
 tbody tr:not(:has(td:not(:empty))) td {
   padding: 0;
-  height: 3px;
+  height: 2px;
   background-color: #0c89e5;
+}
+
+// Отступы перед и после маркированных списков
+article ul,
+article ol {
+  margin-block: 0.4rem;
+}
+article p {
+  margin-block: 0.7rem;
+}
+article li > ul,
+article li > ol {
+  margin-block: 0;
+}
+
+// Уменьшение отступа между заголовком и текстом в выносном блоке
+.callout:not(.is-collapsed) > .callout-title {
+  padding-bottom: 0.3rem;
 }
