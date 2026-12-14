@@ -151,3 +151,9 @@ article iframe.static {
     max-width: none;             // поиск растягивается, а не оставляет пустоту справа
   }
 }
+
+// Оформление полосы "---"
+:root[saved-theme="echo"] hr {
+  height: 3px;
+  background: linear-gradient(to right, transparent, var(--secondary), transparent);
+}
