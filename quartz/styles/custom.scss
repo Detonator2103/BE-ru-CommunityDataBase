@@ -155,5 +155,5 @@ article iframe.static {
 // Оформление полосы "---"
 :root[saved-theme="echo"] hr {
   height: 3px;
-  background: linear-gradient(to right, transparent, var(--secondary), transparent);
+  background: linear-gradient(to right, transparent, #0c89e5, #afe1fc, #0c89e5, transparent);
 }
