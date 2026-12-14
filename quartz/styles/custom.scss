@@ -157,3 +157,13 @@ article iframe.static {
   height: 3px;
   background: linear-gradient(to right, transparent, #0c89e5, #afe1fc, #0c89e5, transparent);
 }
+
+/* строка таблицы, где все ячейки пустые, рисуется как разделитель */
+tbody tr:not(:has(td:not(:empty))) {
+  border-bottom: none;
+}
+tbody tr:not(:has(td:not(:empty))) td {
+  padding: 0;
+  height: 3px;
+  background-color: #0c89e5;\
+}
